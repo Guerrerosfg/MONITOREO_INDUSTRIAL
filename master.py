@@ -34,3 +34,6 @@ print("\n--- Modo Calibración ---")
 ajuste_tecnico = 2.5
 lectura_sensor = calibrar_sensor(lectura_sensor, ajuste_tecnico)
 print(f"Temperatura tras calibración de +{ajuste_tecnico}°C: {lectura_sensor}°C")
+
+
+#Revisado por "El ingeniero mas capo :v"
